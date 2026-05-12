@@ -1,5 +1,31 @@
+# IDE Settings
 .vscode/
+.idea/
+*.swp
+*.sts4
+
+# Build Outputs (Java/Maven)
 target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs and Temp files
 *.log
 hs_err_pid*
 replay_pid*
+.docker/
+
+# Frontend (Node)
+node_modules/
+dist/
+.eslintcache
+
+# Environment Variables (Security)
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
